@@ -75,28 +75,6 @@ Average age, average happiness scores, and average salary use Power BI's built-i
 
 ---
 
-## 🚀 How to Use This Project
-
-1. Clone or download this repo.
-2. Open **`data_professional_survey_dashboard.pbit`** in [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free).
-3. When prompted, point the template at your local copy of the survey Excel file (`Power BI - Final Project.xlsx`).
-4. Click **Load**. The dashboard rebuilds with the full cleaning pipeline applied.
-
-> The `.pbit` is a template, so it contains the report design, data model, and queries but **not the underlying data**.
-
----
-
-## 📁 Repository Structure
-
-```
-├── README.md
-├── data_professional_survey_dashboard.pbit   # Power BI template
-└── images/
-    └── dashboard-snapshot.png                # Dashboard preview
-```
-
----
-
 ## Data Source
 
 This project uses responses from a survey of data professionals conducted by **Alex the Analyst**, covering job title, salary range, favorite programming language, job satisfaction, and demographics. Dataset: [[link to their GitHub](https://github.com/their-username/their-repo)](https://github.com/AlexTheAnalyst/Power-BI/blob/main/Power%20BI%20-%20Final%20Project.xlsx)
