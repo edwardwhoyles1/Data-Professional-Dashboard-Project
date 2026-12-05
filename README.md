@@ -77,4 +77,4 @@ Average age, average happiness scores, and average salary use Power BI's built-i
 
 ## Data Source
 
-This project uses responses from a survey of data professionals conducted by **Alex the Analyst**, covering job title, salary range, favorite programming language, job satisfaction, and demographics. Dataset: (https://github.com/their-username/their-repo)](https://github.com/AlexTheAnalyst/Power-BI/blob/main/Power%20BI%20-%20Final%20Project.xlsx)
+This project uses responses from a survey of data professionals conducted by **Alex the Analyst**, covering job title, salary range, favorite programming language, job satisfaction, and demographics. Dataset: https://github.com/AlexTheAnalyst/Power-BI/blob/main/Power%20BI%20-%20Final%20Project.xlsx
